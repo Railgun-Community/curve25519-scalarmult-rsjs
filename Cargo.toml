@@ -3,6 +3,7 @@ name = "curve25519-scalarmult-rsjs"
 version = "0.1.0"
 license = "MIT"
 edition = "2018"
+resolver = "2"
 exclude = ["index.node"]
 
 [lib]
@@ -13,7 +14,7 @@ node-bindgen = "5.1"
 curve25519-dalek = "3"
 
 [build-dependencies]
-node-bindgen = { version = "5.1", features = ["build"] }
+node-bindgen = { version = "5.1", default-features = false, features = ["build"] }
 
 [target."cfg(windows)".build-dependencies.http_req]
 version = "0.7.2"
